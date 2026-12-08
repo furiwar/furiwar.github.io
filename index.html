@@ -28,23 +28,22 @@ section.wrap{padding-block:60px}.section-title{font-size:clamp(2rem,5vw,3.55rem)
 @media(max-width:700px){.wrap{width:calc(100% - 32px)}.bar{min-height:60px}.nav{gap:12px}.nav a{font-size:.88rem}.nav a:first-child{display:none}.brand{letter-spacing:.08em;font-size:.88rem}.hero{min-height:590px;align-items:end}.hero-art{height:76%;object-position:64% 30%}.veil{background:linear-gradient(0deg,#141219 4%,#141219f7 25%,#141219ad 54%,#160f1d25 97%)}.intro{padding-block:100px 36px}.lead{font-size:1rem}.cards,.gallery{grid-template-columns:1fr}section.wrap{padding-block:42px}.bottom .cta{width:100%}}
 </style>
 <style id="hb-analytics-style">
-.hb-analytics-wrap{max-width:1120px;width:calc(100% - 32px);margin:0 auto;padding:10px 0 14px}
-.hb-analytics-settings,.hb-analytics-panel button{cursor:pointer;font:inherit;color:#f5eee4;background:#26202e;border:1px solid #edbf8670;border-radius:4px;padding:8px 12px}
-.hb-analytics-settings{font-size:.875rem}
-.hb-analytics-panel{box-sizing:border-box;position:fixed;z-index:30;right:16px;bottom:16px;max-width:400px;width:calc(100% - 32px);padding:16px;border:1px solid #edbf8699;border-radius:6px;color:#f5eee4;background:#201b26;box-shadow:0 12px 40px #0008;font:14px/1.5 system-ui,sans-serif}
-.hb-analytics-panel[hidden],.hb-analytics-settings[hidden]{display:none}
-.hb-analytics-panel p{margin:5px 0 12px}.hb-analytics-panel a{color:#edbf86}
-.hb-analytics-actions{display:flex;flex-wrap:wrap;gap:8px}
-.hb-analytics-panel button{min-height:44px}.hb-analytics-panel button:first-child{color:#1d141a;background:#edbf86}
+.hb-analytics-wrap,.hb-analytics-slot{max-width:1120px;width:calc(100% - 32px);margin:0 auto}.hb-analytics-wrap{padding:10px 0 14px}
+.hb-analytics-settings,.hb-analytics-panel button{cursor:pointer;font:inherit;color:#f5eee4;background:#30243a;border:1px solid #edbf86;border-radius:4px;padding:8px 12px;min-height:44px}.hb-analytics-panel button:hover,.hb-analytics-settings:hover{background:#46324e}
+.hb-analytics-panel{box-sizing:border-box;display:grid;grid-template-columns:1fr auto;align-items:center;gap:14px 20px;margin:12px 0;padding:14px 18px;border:1px solid #edbf86;border-radius:6px;color:#f5eee4;background:#241d2a;font:14px/1.5 system-ui,sans-serif}.hb-analytics-panel strong{font-size:16px}
+.hb-analytics-panel[hidden],.hb-analytics-settings[hidden],.hb-feedback [hidden]{display:none}.hb-analytics-panel p{margin:4px 0 0}.hb-analytics-panel a,.hb-feedback a:not(.button){color:#edbf86;text-decoration:underline}.hb-analytics-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hb-feedback{border:1px solid #504039;background:#201b26;border-radius:8px;padding:clamp(16px,4vw,36px);max-width:760px;margin:0 auto;overflow-wrap:anywhere}.hb-feedback label{display:grid;gap:5px;margin:0 0 14px;font-weight:600}.hb-feedback input,.hb-feedback select,.hb-feedback textarea{box-sizing:border-box;display:block;width:100%;min-width:0;min-height:44px;border:1px solid #9a7a5e;border-radius:4px;background:#14131a;color:#f5eee4;padding:8px 12px;font:inherit}.hb-feedback textarea{min-height:110px;resize:vertical}.hb-feedback-actions{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:center}.hb-feedback small{display:block;margin:10px 0 16px;color:#c5bdba}
+ @media(max-width:680px){.hb-analytics-panel{grid-template-columns:1fr;padding:12px}.hb-analytics-actions button{padding-inline:6px}.mast nav,.nav{flex-wrap:wrap}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
 <header class="top"><div class="wrap bar">
 <a class="brand" href="/" aria-label="ХейБлейд, главная"><img src="/favicon.svg" alt="" width="30" height="30">ХЕЙБЛЕЙД</a>
-<nav class="nav" aria-label="Навигация"><a href="#about">Об игре</a><a href="/heyBlade/#android">Скачать</a></nav>
+<nav class="nav" aria-label="Навигация"><a href="#about">Об игре</a><a href="/heyBlade/#android">Скачать</a><a href="/heyBlade/#feedback">Отзывы</a></nav>
 </div></header>
 <main id="main">
+<div id="hb-analytics-head" class="hb-analytics-slot"></div>
 <section class="hero" aria-labelledby="name">
 <img class="hero-art" src="/heyBlade/art/tower.webp" alt="" fetchpriority="high"><div class="veil"></div>
 <div class="wrap intro">
@@ -78,11 +77,9 @@ section.wrap{padding-block:60px}.section-title{font-size:clamp(2rem,5vw,3.55rem)
 </main>
 <footer><div class="wrap">ХейБлейд · мобильная 2D RPG в разработке</div></footer>
 <div class="hb-analytics-wrap"><button type="button" class="hb-analytics-settings" id="hb-analytics-settings" aria-controls="hb-analytics-panel" aria-expanded="false" hidden>Настройки аналитики</button></div>
-<aside class="hb-analytics-panel" id="hb-analytics-panel" aria-label="Настройки аналитики" hidden>
-<strong>Статистика сайта</strong>
-<p>С твоего согласия Яндекс Метрика считает посещения и может использовать cookies. Запись действий отключена. Скачать игру можно и без аналитики. <a href="https://yandex.ru/legal/confidential/">Политика Яндекса</a>.</p>
-<div class="hb-analytics-actions"><button type="button" id="hb-analytics-yes">Разрешить аналитику</button><button type="button" id="hb-analytics-no">Не разрешать</button></div>
-</aside>
+<aside class="hb-analytics-panel" id="hb-analytics-panel" aria-labelledby="hb-analytics-title" hidden>
+<div><strong id="hb-analytics-title">Статистика сайта</strong><p>Разрешить Яндекс Метрике считать посещения? Она может использовать cookies. Запись действий отключена. Скачать игру и оставить отзыв можно с любым выбором. <a href="https://yandex.ru/legal/confidential/">Политика Яндекса</a>.</p></div>
+<div class="hb-analytics-actions"><button type="button" id="hb-analytics-yes">Разрешить</button><button type="button" id="hb-analytics-no">Не разрешать</button></div></aside>
 <script id="hb-analytics-script">
 (function () {
   'use strict';
@@ -112,13 +109,15 @@ section.wrap{padding-block:60px}.section-title{font-size:clamp(2rem,5vw,3.55rem)
     tag.src = 'https://mc.yandex.ru/metrika/tag.js';
     document.head.appendChild(tag);
   }
+  var slot = document.getElementById(location.hash === "#android" ? "hb-analytics-apk" : "hb-analytics-head") || document.getElementById("hb-analytics-head");
+  if (slot) slot.appendChild(panel);
   settings.hidden = false;
-  settings.addEventListener('click', function () { setOpen(panel.hidden); if (!panel.hidden) yes.focus(); });
-  yes.addEventListener('click', function () { save('allow'); start(); settings.focus(); });
+  settings.addEventListener('click', function () { var open = panel.hidden; if (open) settings.parentNode.appendChild(panel); setOpen(open); if (open) panel.querySelector('button').focus(); });
+  yes.addEventListener('click', function () { save('allow'); start(); settings.focus({preventScroll:true}); });
   no.addEventListener('click', function () {
     save('deny');
     if (started) window.location.reload();
-    else settings.focus();
+    else settings.focus({preventScroll:true});
   });
   setOpen(remembered !== 'allow' && remembered !== 'deny');
   if (remembered === 'allow') start();
